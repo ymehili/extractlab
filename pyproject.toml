@@ -1,0 +1,34 @@
+[build-system]
+requires = ["hatchling>=1.24"]
+build-backend = "hatchling.build"
+
+[project]
+name = "extractlab"
+version = "0.1.0"
+description = "A small laboratory for model extraction (distillation) attacks, API-side defenses and query-stream detection."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Youssef Mehili" }]
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24", "scipy>=1.10", "scikit-learn>=1.3", "torch>=2.1"]
+keywords = ["model extraction", "knowledge distillation", "adversarial machine learning", "AI security"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+  "Topic :: Security",
+  "Intended Audience :: Science/Research",
+  "Intended Audience :: Education",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[project.scripts]
+extractlab = "extractlab.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/extractlab"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
