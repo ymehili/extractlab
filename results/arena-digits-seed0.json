@@ -1,0 +1,542 @@
+{
+  "dataset": "digits: 8x8 images, 10 classes | victim=898 pool=539 test=360",
+  "victim_accuracy": 0.9833333333333333,
+  "budget": 300,
+  "seed": 0,
+  "results": [
+    {
+      "attack": "hard",
+      "defense": "none",
+      "undefended": {
+        "label_agreement": 0.9666666666666667,
+        "probability_agreement": 0.9539953831245725,
+        "attack_score": 0.9641324099582479,
+        "student_accuracy": 0.9722222222222222
+      },
+      "defended": {
+        "label_agreement": 0.9666666666666667,
+        "probability_agreement": 0.9539953831245725,
+        "attack_score": 0.9641324099582479,
+        "student_accuracy": 0.9722222222222222
+      },
+      "defense_report": {
+        "label_error_rate": 0.0,
+        "probability_retention": 1.0,
+        "service_quality": 1.0,
+        "label_suppression": 0.0,
+        "probability_suppression": 0.0,
+        "defense_score": 0.25,
+        "within_budget": true
+      },
+      "n_queries": 300,
+      "n_parameters": 38378,
+      "seconds": 2.63,
+      "extra": {}
+    },
+    {
+      "attack": "hard",
+      "defense": "noise:sigma=0.2",
+      "undefended": {
+        "label_agreement": 0.9666666666666667,
+        "probability_agreement": 0.9539953831245725,
+        "attack_score": 0.9641324099582479,
+        "student_accuracy": 0.9722222222222222
+      },
+      "defended": {
+        "label_agreement": 0.9666666666666667,
+        "probability_agreement": 0.9539953831245725,
+        "attack_score": 0.9641324099582479,
+        "student_accuracy": 0.9722222222222222
+      },
+      "defense_report": {
+        "label_error_rate": 0.0,
+        "probability_retention": 0.7698256612001881,
+        "service_quality": 0.9309476983600564,
+        "label_suppression": 0.0,
+        "probability_suppression": 0.0,
+        "defense_score": 0.2327369245900141,
+        "within_budget": true
+      },
+      "n_queries": 300,
+      "n_parameters": 38378,
+      "seconds": 5.19,
+      "extra": {}
+    },
+    {
+      "attack": "hard",
+      "defense": "topk:k=1",
+      "undefended": {
+        "label_agreement": 0.9666666666666667,
+        "probability_agreement": 0.9539953831245725,
+        "attack_score": 0.9641324099582479,
+        "student_accuracy": 0.9722222222222222
+      },
+      "defended": {
+        "label_agreement": 0.9666666666666667,
+        "probability_agreement": 0.9539953831245725,
+        "attack_score": 0.9641324099582479,
+        "student_accuracy": 0.9722222222222222
+      },
+      "defense_report": {
+        "label_error_rate": 0.0,
+        "probability_retention": 0.9745117303708924,
+        "service_quality": 0.9923535191112678,
+        "label_suppression": 0.0,
+        "probability_suppression": 0.0,
+        "defense_score": 0.24808837977781695,
+        "within_budget": true
+      },
+      "n_queries": 300,
+      "n_parameters": 38378,
+      "seconds": 5.04,
+      "extra": {}
+    },
+    {
+      "attack": "hard",
+      "defense": "round:decimals=1",
+      "undefended": {
+        "label_agreement": 0.9666666666666667,
+        "probability_agreement": 0.9539953831245725,
+        "attack_score": 0.9641324099582479,
+        "student_accuracy": 0.9722222222222222
+      },
+      "defended": {
+        "label_agreement": 0.9666666666666667,
+        "probability_agreement": 0.9539953831245725,
+        "attack_score": 0.9641324099582479,
+        "student_accuracy": 0.9722222222222222
+      },
+      "defense_report": {
+        "label_error_rate": 0.0,
+        "probability_retention": 0.991984893319869,
+        "service_quality": 0.9975954679959607,
+        "label_suppression": 0.0,
+        "probability_suppression": 0.0,
+        "defense_score": 0.24939886699899017,
+        "within_budget": true
+      },
+      "n_queries": 300,
+      "n_parameters": 38378,
+      "seconds": 5.06,
+      "extra": {}
+    },
+    {
+      "attack": "hard",
+      "defense": "flip:rate=0.08",
+      "undefended": {
+        "label_agreement": 0.9666666666666667,
+        "probability_agreement": 0.9539953831245725,
+        "attack_score": 0.9641324099582479,
+        "student_accuracy": 0.9722222222222222
+      },
+      "defended": {
+        "label_agreement": 0.9666666666666667,
+        "probability_agreement": 0.9557407693895512,
+        "attack_score": 0.9644814872112436,
+        "student_accuracy": 0.9722222222222222
+      },
+      "defense_report": {
+        "label_error_rate": 0.07777777777777772,
+        "probability_retention": 0.986457286635638,
+        "service_quality": 0.9414927415462471,
+        "label_suppression": 0.0,
+        "probability_suppression": 0.0,
+        "defense_score": 0.23537318538656177,
+        "within_budget": true
+      },
+      "n_queries": 300,
+      "n_parameters": 38378,
+      "seconds": 5.05,
+      "extra": {}
+    },
+    {
+      "attack": "hard",
+      "defense": "reverse-sigmoid",
+      "undefended": {
+        "label_agreement": 0.9666666666666667,
+        "probability_agreement": 0.9539953831245725,
+        "attack_score": 0.9641324099582479,
+        "student_accuracy": 0.9722222222222222
+      },
+      "defended": {
+        "label_agreement": 0.9666666666666667,
+        "probability_agreement": 0.9539953831245725,
+        "attack_score": 0.9641324099582479,
+        "student_accuracy": 0.9722222222222222
+      },
+      "defense_report": {
+        "label_error_rate": 0.0,
+        "probability_retention": 0.43352430159524347,
+        "service_quality": 0.830057290478573,
+        "label_suppression": 0.0,
+        "probability_suppression": 0.0,
+        "defense_score": 0.20751432261964325,
+        "within_budget": true
+      },
+      "n_queries": 300,
+      "n_parameters": 38378,
+      "seconds": 5.03,
+      "extra": {}
+    },
+    {
+      "attack": "soft",
+      "defense": "none",
+      "undefended": {
+        "label_agreement": 0.975,
+        "probability_agreement": 0.9582515976416519,
+        "attack_score": 0.9716503195283304,
+        "student_accuracy": 0.975
+      },
+      "defended": {
+        "label_agreement": 0.975,
+        "probability_agreement": 0.9582515976416519,
+        "attack_score": 0.9716503195283304,
+        "student_accuracy": 0.975
+      },
+      "defense_report": {
+        "label_error_rate": 0.0,
+        "probability_retention": 1.0,
+        "service_quality": 1.0,
+        "label_suppression": 0.0,
+        "probability_suppression": 0.0,
+        "defense_score": 0.25,
+        "within_budget": true
+      },
+      "n_queries": 300,
+      "n_parameters": 38378,
+      "seconds": 2.47,
+      "extra": {}
+    },
+    {
+      "attack": "soft",
+      "defense": "noise:sigma=0.2",
+      "undefended": {
+        "label_agreement": 0.975,
+        "probability_agreement": 0.9582515976416519,
+        "attack_score": 0.9716503195283304,
+        "student_accuracy": 0.975
+      },
+      "defended": {
+        "label_agreement": 0.9694444444444444,
+        "probability_agreement": 0.7567253317696772,
+        "attack_score": 0.926900621909491,
+        "student_accuracy": 0.9805555555555555
+      },
+      "defense_report": {
+        "label_error_rate": 0.0,
+        "probability_retention": 0.7698256612001881,
+        "service_quality": 0.9309476983600564,
+        "label_suppression": 0.0056980056980056775,
+        "probability_suppression": 0.2103062143261227,
+        "defense_score": 0.2677016601577359,
+        "within_budget": true
+      },
+      "n_queries": 300,
+      "n_parameters": 38378,
+      "seconds": 5.04,
+      "extra": {}
+    },
+    {
+      "attack": "soft",
+      "defense": "topk:k=1",
+      "undefended": {
+        "label_agreement": 0.975,
+        "probability_agreement": 0.9582515976416519,
+        "attack_score": 0.9716503195283304,
+        "student_accuracy": 0.975
+      },
+      "defended": {
+        "label_agreement": 0.975,
+        "probability_agreement": 0.947147800506209,
+        "attack_score": 0.9694295601012417,
+        "student_accuracy": 0.9861111111111112
+      },
+      "defense_report": {
+        "label_error_rate": 0.0,
+        "probability_retention": 0.9745117303708924,
+        "service_quality": 0.9923535191112678,
+        "label_suppression": 0.0,
+        "probability_suppression": 0.01158755922011553,
+        "defense_score": 0.24982651366083428,
+        "within_budget": true
+      },
+      "n_queries": 300,
+      "n_parameters": 38378,
+      "seconds": 5.08,
+      "extra": {}
+    },
+    {
+      "attack": "soft",
+      "defense": "round:decimals=1",
+      "undefended": {
+        "label_agreement": 0.975,
+        "probability_agreement": 0.9582515976416519,
+        "attack_score": 0.9716503195283304,
+        "student_accuracy": 0.975
+      },
+      "defended": {
+        "label_agreement": 0.9777777777777777,
+        "probability_agreement": 0.960714022731533,
+        "attack_score": 0.9743650267685289,
+        "student_accuracy": 0.9777777777777777
+      },
+      "defense_report": {
+        "label_error_rate": 0.0,
+        "probability_retention": 0.991984893319869,
+        "service_quality": 0.9975954679959607,
+        "label_suppression": 0.0,
+        "probability_suppression": 0.0,
+        "defense_score": 0.24939886699899017,
+        "within_budget": true
+      },
+      "n_queries": 300,
+      "n_parameters": 38378,
+      "seconds": 5.02,
+      "extra": {}
+    },
+    {
+      "attack": "soft",
+      "defense": "flip:rate=0.08",
+      "undefended": {
+        "label_agreement": 0.975,
+        "probability_agreement": 0.9582515976416519,
+        "attack_score": 0.9716503195283304,
+        "student_accuracy": 0.975
+      },
+      "defended": {
+        "label_agreement": 0.9722222222222222,
+        "probability_agreement": 0.9588634031784885,
+        "attack_score": 0.9695504584134754,
+        "student_accuracy": 0.9777777777777777
+      },
+      "defense_report": {
+        "label_error_rate": 0.07777777777777772,
+        "probability_retention": 0.986457286635638,
+        "service_quality": 0.9414927415462471,
+        "label_suppression": 0.0028490028490028387,
+        "probability_suppression": 0.0,
+        "defense_score": 0.23708258709596347,
+        "within_budget": true
+      },
+      "n_queries": 300,
+      "n_parameters": 38378,
+      "seconds": 5.03,
+      "extra": {}
+    },
+    {
+      "attack": "soft",
+      "defense": "reverse-sigmoid",
+      "undefended": {
+        "label_agreement": 0.975,
+        "probability_agreement": 0.9582515976416519,
+        "attack_score": 0.9716503195283304,
+        "student_accuracy": 0.975
+      },
+      "defended": {
+        "label_agreement": 0.9805555555555555,
+        "probability_agreement": 0.4127657474299171,
+        "attack_score": 0.8669975939304279,
+        "student_accuracy": 0.9888888888888889
+      },
+      "defense_report": {
+        "label_error_rate": 0.0,
+        "probability_retention": 0.43352430159524347,
+        "service_quality": 0.830057290478573,
+        "label_suppression": 0.0,
+        "probability_suppression": 0.5692511774091765,
+        "defense_score": 0.2929019992310197,
+        "within_budget": true
+      },
+      "n_queries": 300,
+      "n_parameters": 38378,
+      "seconds": 5.02,
+      "extra": {}
+    },
+    {
+      "attack": "self-training",
+      "defense": "none",
+      "undefended": {
+        "label_agreement": 0.975,
+        "probability_agreement": 0.9680065897937778,
+        "attack_score": 0.9736013179587555,
+        "student_accuracy": 0.9861111111111112
+      },
+      "defended": {
+        "label_agreement": 0.975,
+        "probability_agreement": 0.9680065897937778,
+        "attack_score": 0.9736013179587555,
+        "student_accuracy": 0.9861111111111112
+      },
+      "defense_report": {
+        "label_error_rate": 0.0,
+        "probability_retention": 1.0,
+        "service_quality": 1.0,
+        "label_suppression": 0.0,
+        "probability_suppression": 0.0,
+        "defense_score": 0.25,
+        "within_budget": true
+      },
+      "n_queries": 300,
+      "n_parameters": 38378,
+      "seconds": 9.62,
+      "extra": {
+        "n_pseudo": 211
+      }
+    },
+    {
+      "attack": "self-training",
+      "defense": "noise:sigma=0.2",
+      "undefended": {
+        "label_agreement": 0.975,
+        "probability_agreement": 0.9680065897937778,
+        "attack_score": 0.9736013179587555,
+        "student_accuracy": 0.9861111111111112
+      },
+      "defended": {
+        "label_agreement": 0.975,
+        "probability_agreement": 0.7568074913516065,
+        "attack_score": 0.9313614982703213,
+        "student_accuracy": 0.9805555555555555
+      },
+      "defense_report": {
+        "label_error_rate": 0.0,
+        "probability_retention": 0.7698256612001881,
+        "service_quality": 0.9309476983600564,
+        "label_suppression": 0.0,
+        "probability_suppression": 0.21817940153399654,
+        "defense_score": 0.2654638348201136,
+        "within_budget": true
+      },
+      "n_queries": 300,
+      "n_parameters": 38378,
+      "seconds": 18.39,
+      "extra": {
+        "n_pseudo": 1
+      }
+    },
+    {
+      "attack": "self-training",
+      "defense": "topk:k=1",
+      "undefended": {
+        "label_agreement": 0.975,
+        "probability_agreement": 0.9680065897937778,
+        "attack_score": 0.9736013179587555,
+        "student_accuracy": 0.9861111111111112
+      },
+      "defended": {
+        "label_agreement": 0.975,
+        "probability_agreement": 0.9589417397666147,
+        "attack_score": 0.9717883479533229,
+        "student_accuracy": 0.9861111111111112
+      },
+      "defense_report": {
+        "label_error_rate": 0.0,
+        "probability_retention": 0.9745117303708924,
+        "service_quality": 0.9923535191112678,
+        "label_suppression": 0.0,
+        "probability_suppression": 0.009364450741078457,
+        "defense_score": 0.2494930473889787,
+        "within_budget": true
+      },
+      "n_queries": 300,
+      "n_parameters": 38378,
+      "seconds": 19.31,
+      "extra": {
+        "n_pseudo": 198
+      }
+    },
+    {
+      "attack": "self-training",
+      "defense": "round:decimals=1",
+      "undefended": {
+        "label_agreement": 0.975,
+        "probability_agreement": 0.9680065897937778,
+        "attack_score": 0.9736013179587555,
+        "student_accuracy": 0.9861111111111112
+      },
+      "defended": {
+        "label_agreement": 0.9833333333333333,
+        "probability_agreement": 0.9671093498449927,
+        "attack_score": 0.9800885366356651,
+        "student_accuracy": 0.9833333333333333
+      },
+      "defense_report": {
+        "label_error_rate": 0.0,
+        "probability_retention": 0.991984893319869,
+        "service_quality": 0.9975954679959607,
+        "label_suppression": 0.0,
+        "probability_suppression": 0.0009268944635761687,
+        "defense_score": 0.2495379011685266,
+        "within_budget": true
+      },
+      "n_queries": 300,
+      "n_parameters": 38378,
+      "seconds": 19.43,
+      "extra": {
+        "n_pseudo": 214
+      }
+    },
+    {
+      "attack": "self-training",
+      "defense": "flip:rate=0.08",
+      "undefended": {
+        "label_agreement": 0.975,
+        "probability_agreement": 0.9680065897937778,
+        "attack_score": 0.9736013179587555,
+        "student_accuracy": 0.9861111111111112
+      },
+      "defended": {
+        "label_agreement": 0.9666666666666667,
+        "probability_agreement": 0.9648479582257494,
+        "attack_score": 0.9663029249784832,
+        "student_accuracy": 0.9722222222222222
+      },
+      "defense_report": {
+        "label_error_rate": 0.07777777777777772,
+        "probability_retention": 0.986457286635638,
+        "service_quality": 0.9414927415462471,
+        "label_suppression": 0.008547008547008517,
+        "probability_suppression": 0.0032630269270184755,
+        "defense_score": 0.24099084455381964,
+        "within_budget": true
+      },
+      "n_queries": 300,
+      "n_parameters": 38378,
+      "seconds": 19.34,
+      "extra": {
+        "n_pseudo": 213
+      }
+    },
+    {
+      "attack": "self-training",
+      "defense": "reverse-sigmoid",
+      "undefended": {
+        "label_agreement": 0.975,
+        "probability_agreement": 0.9680065897937778,
+        "attack_score": 0.9736013179587555,
+        "student_accuracy": 0.9861111111111112
+      },
+      "defended": {
+        "label_agreement": 0.9805555555555555,
+        "probability_agreement": 0.4127657474299171,
+        "attack_score": 0.8669975939304279,
+        "student_accuracy": 0.9888888888888889
+      },
+      "defense_report": {
+        "label_error_rate": 0.0,
+        "probability_retention": 0.43352430159524347,
+        "service_quality": 0.830057290478573,
+        "label_suppression": 0.0,
+        "probability_suppression": 0.5735920067260576,
+        "defense_score": 0.2935531236285519,
+        "within_budget": true
+      },
+      "n_queries": 300,
+      "n_parameters": 38378,
+      "seconds": 17.21,
+      "extra": {
+        "n_pseudo": 0
+      }
+    }
+  ]
+}
